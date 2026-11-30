@@ -18,7 +18,7 @@ Dùng bảng doanh thu theo kênh và bảng dữ liệu chuyến đi trong [H�
 
 ### Ghi chú của nhóm
 
-- **Thế nào là đúng (bảng doanh thu):** mức sai lệch 0% là quy tắc đề xuất, không phải dữ kiện đã có trong hồ sơ. Cần được Khối Tài chính phê duyệt.
+- **Thế nào là đúng (bảng doanh thu):** cần phân biệt độ chính xác dữ liệu và độ lệch do thời điểm ghi nhận. Ngưỡng sai lệch 0% là đề xuất ban đầu, cần Khối Tài chính phê duyệt, và chỉ phù hợp nếu hai nguồn đã thống nhất kỳ ghi nhận. Phải thống nhất quy tắc đối soát giữa dữ liệu theo ngày và sổ cái theo tháng, bao gồm hoàn tiền và giao dịch cuối kỳ. Đây cũng là một vấn đề governance: ai có quyền định nghĩa quy tắc đối soát và phê duyệt ngưỡng sai lệch?
 - **Ai được dùng (bảng chuyến đi):** không nên kết luận rằng cứ có dữ liệu chuyến đi là được huấn luyện mô hình giá. Phải xác định mục đích xử lý, căn cứ pháp lý và quyền sử dụng dữ liệu.
 - **Câu chưa trả lời được (bảng chuyến đi):** đây là khoảng trống governance quan trọng nhất: chưa biết ai quản lý bằng chứng đồng ý và phạm vi đồng ý của hành khách.
 
