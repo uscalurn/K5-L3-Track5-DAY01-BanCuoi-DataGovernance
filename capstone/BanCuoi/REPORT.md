@@ -40,30 +40,6 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 | 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | **Kiểu 2: Chính sách không ai thực thi.** Quy trình ISA đã tồn tại, nhưng khi phát hiện xung đột dữ liệu, nhóm vẫn giải quyết qua email thay vì đưa vấn đề vào hệ thống theo dõi chính thức. Đây là thất bại trong thực thi quy trình, không đơn thuần là thiếu chính sách.<br>**Dấu hiệu đo được từ trước:** tháng 4/1999, chỉ trong vòng một tuần sau khi bắt đầu sử dụng các tệp AMD đã sửa định dạng, nhóm nhận thấy dữ liệu bất thường; AMD xảy ra thường xuyên gấp 10–14 lần dự kiến của nhóm điều hướng; sai lệch đơn vị gây chênh lệch hệ số 4,45 lần. | Báo cáo NASA, trang 17–18 và 22 |
 | 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | **Trực tiếp:** báo cáo giai đoạn I không nêu giá trị bằng tiền của tàu MCO hoặc tổng chi phí sứ mệnh, vì vậy không tự gán một con số cho thiệt hại trực tiếp.<br>**Làm lại:** thành lập hai nhóm điều tra tại JPL trước khi có ban điều tra NASA; thành lập Mishap Investigation Board ngày 15/10/1999; họp điều tra tại JPL trong 5 ngày, từ 18–22/10/1999; rà soát phần mềm, quy trình xác minh, giao tiếp giữa các nhóm và xây dựng khuyến nghị phòng ngừa. Ước tính: 45 ngày công cho riêng ban điều tra, giả định 9 thành viên làm việc đủ 5 ngày (9 × 5). Đây chỉ là ước tính tối thiểu, chưa tính thời gian chuẩn bị, nhân sự kỹ thuật và hai nhóm điều tra JPL; không phải số liệu chi phí NASA công bố.<br>**Cơ hội bị lỡ:** mất nhiệm vụ vệ tinh thời tiết liên hành tinh đầu tiên của NASA tại sao Hỏa; mất vai trò chuyển tiếp thông tin liên lạc cho Mars Polar Lander; mất giai đoạn lập bản đồ khoa học dự kiến từ tháng 3/2000 đến tháng 1/2002, khoảng 22 tháng. Báo cáo giai đoạn I không có số liệu định giá bằng tiền cho những cơ hội này. | Báo cáo NASA, trang 6, 9–13 (trực tiếp, cơ hội bị lỡ); trang 15–16 (làm lại) |
 
-> **GỢI Ý CÂU 5–7 (Người 3) · XÓA TRƯỚC KHI NỘP**
->
-> Làm sau khi nhóm đã chốt câu 4. Câu 5–7 đều xoay quanh quyết định ở câu 4.
->
-> **Câu 5 · Vai trò** (video L2)
-> - Quyết định ở câu 4 là quyết định về *nghiệp vụ* (con số này nghĩa là gì, có được dùng không) hay về *vận hành hệ thống*?
-> - Trong hồ sơ ca, ai *muốn làm*, ai *chạy hệ thống*, ai *chịu trách nhiệm kết quả*? Người có quyền quyết thường là người thứ ba.
-> - Ghi **một chức danh** và một câu lý do. "Phòng IT", "cả nhóm", tên một đơn vị chỉ được nửa điểm hoặc 0.
->
-> **Câu 6 · Kiểu hỏng** (video L4). Năm kiểu:
-> 1. Mua công cụ trước khi có vai trò: có công cụ, không có người quyết.
-> 2. Chính sách không ai thực thi: quy tắc có trên giấy, không ai buộc làm theo.
-> 3. Steward kiêm nhiệm: có tên vai trò, không có giờ thật cho việc đó.
-> 4. Không đo được: không chứng minh được gì, nên mất ngân sách.
-> 5. Chỉ biết nói không: đường chính thức quá chậm, nên người ta đi vòng.
-> - Trong ca, đã có quy tắc hay điều kiện nào trên giấy chưa? Có ai được giao vai mà không làm? Có ai đi đường tắt không?
-> - Phải kèm **một dấu hiệu đo được từ trước**: một con số, một bản ghi, một sự kiện có ngày. Ví dụ dạng: "từ ngày ..., bảng ... đã ...". Nếu không kiểu nào khớp gọn, lập luận vì sao; vẫn được đủ điểm.
->
-> **Câu 7 · Chi phí** (video L3)
-> - *Trực tiếp*: tiền mất ngay vì sự cố (lỗ, hoàn trả, phạt).
-> - *Làm lại*: công sức truy lỗi, sửa, đối soát, điều tra.
-> - *Cơ hội bị lỡ*: chỉ ghi khi hồ sơ có số liệu, không tự bịa.
-> - Mỗi con số ghi nguồn (trang nào của báo cáo gốc). Số nào là ước đoán thì ghi **khoảng** (từ ... đến ...) và **giả định** (vì sao chọn khoảng đó).
-
 ## Phần B · Thẻ kiểm soát
 
 ### Thẻ 1
