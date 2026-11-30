@@ -92,25 +92,17 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 ### Thẻ 3
 
-> **GỢI Ý THẺ 3 (Người 3) · XÓA TRƯỚC KHI NỘP**
->
-> - **Chặn ở đâu?** Thẻ 1 và 2 của bạn khác có thể chặn ở chỗ khác. Thẻ 3 nên chặn ở một điểm khác trong chuỗi *lỗi tồn tại → có người thấy → quyết định chính thức*, để 3 thẻ không trùng nhau.
-> - **Ngưỡng:** phải kiểm tra được bằng có/không hoặc một con số. "Lệch quá X%", "chưa có chữ ký thì không chạy" đạt; "theo dõi kỹ hơn" không đạt.
-> - **Người ký:** đúng một chức danh. Thường khớp với vai trò ở câu 5.
-> - **Tự động:** hệ thống tự chặn, tự báo hoặc tự ghi. Cuộc họp, email nhắc nhở không tính.
-> - **Bằng chứng:** sau khi chạy, để lại gì để người khác kiểm lại được (log, bản ghi phê duyệt, phiếu)?
-> - **Đáng làm không:** so *chi phí một lần chạy × số lần chạy* với *xác suất xảy ra × thiệt hại* (lấy từ câu 7). Ghi rõ giả định.
-> - Viết xong, gửi cho bạn khác trong nhóm soát 4 tiêu chí: ngưỡng, người ký, tự động, bằng chứng.
+Thẻ 2 phát hiện lỗi kỹ thuật; Thẻ 3 bảo đảm mọi bất thường đã được phát hiện phải được đưa vào quy trình ISA và có người chịu trách nhiệm phê duyệt trước khi tiếp tục sử dụng dữ liệu.
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Kiểm soát bắt buộc mở ISA và phê duyệt bất thường dữ liệu trước khi sử dụng dữ liệu điều hướng. |
+| Đặt ở đâu | Chặn ở bước 3 – quyết định chính thức. Tại hệ thống quản lý nhiệm vụ và quy trình ISA của JPL, trước mỗi lần phần mềm điều hướng tiếp nhận và sử dụng tệp AMD. |
+| Ngưỡng hoặc điều kiện | Tự động kích hoạt khi một trong hai điều kiện xảy ra:<br>• Số lần xuất hiện AMD vượt quá 2 lần mức dự kiến trong một chu kỳ xử lý.<br>• Có bất kỳ sai lệch nào giữa dữ liệu AMD và đặc tả SIS.<br>Con số 10–14 lần trong báo cáo NASA có thể dùng làm bằng chứng để xây dựng ngưỡng, nhưng không nên lấy chính 10–14 làm ngưỡng cảnh báo vì khi đạt mức đó thì bất thường đã quá nghiêm trọng. Ngưỡng 2 lần là giả định thiết kế, cần được phê duyệt. |
+| Người ký (một chức danh) | Mission Assurance Manager (Quản lý đảm bảo nhiệm vụ). Khớp với câu 5: người chịu trách nhiệm giám sát tuân thủ và bảo đảm bất thường được xử lý chính thức. Chỉ người giữ chức danh này được quyền phê duyệt đóng ISA. |
+| Tự động thế nào | Khi phát hiện bất thường, hệ thống:<br>1. Tự động tạo phiếu ISA, gắn mã tệp AMD và thông tin bất thường.<br>2. Tự động chuyển trạng thái dữ liệu sang `BLOCKED`.<br>3. Gửi thông báo cho Mission Assurance Manager.<br>4. Chỉ chuyển sang `APPROVED` khi người này ký xác nhận ISA đã được xử lý.<br>5. Nếu chưa được phê duyệt, phần mềm điều hướng không được phép tiếp nhận tệp AMD.<br>Không phụ thuộc vào việc kỹ sư có nhớ gửi email hay không. |
+| Bằng chứng để lại | • Phiếu ISA có mã định danh duy nhất.<br>• Tệp AMD và kết quả kiểm tra đi kèm.<br>• Thời điểm phát hiện, người được thông báo.<br>• Trạng thái chặn và thời điểm chặn.<br>• Chữ ký điện tử của Mission Assurance Manager.<br>• Lịch sử thay đổi trạng thái và thời điểm cho phép sử dụng lại dữ liệu. |
+| Đáng làm không | **Chi phí kiểm soát (giả định):** xây dựng kiểm soát 40 giờ; bảo trì 2 giờ mỗi tháng; thời gian đánh giá 24 tháng; tổng công sức 88 giờ; đơn giá nhân công giả định 100 USD/giờ; **tổng chi phí 8.800 USD**.<br>**Thiệt hại kỳ vọng (giả định):** xác suất sự cố trong 24 tháng 1%; thiệt hại nếu xảy ra 100 triệu USD; **thiệt hại kỳ vọng 1 triệu USD**. |
 
 ## Đề xuất của nhóm
 
