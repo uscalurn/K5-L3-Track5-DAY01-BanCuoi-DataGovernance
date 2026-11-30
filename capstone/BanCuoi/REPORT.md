@@ -1,25 +1,16 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](Rubric.md).
+- **Nhóm:** BanCuoi
+- **Thành viên:** 3 thành viên; định danh và phân công tại [TEAM.md](../../TEAM.md#thành-viên-và-phân-công).
+- **Ca được giao:** Ca 1 — Mars Climate Orbiter (NASA, 1999)
 
-- **Nhóm:** …
-- **Thành viên:** …
-- **Ca được giao:** …
+## Tóm tắt cho lãnh đạo
 
-> [!TIP]
-> **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
-
-## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
-
-Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
-
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- MCO bị mất ngày 23/09/1999; quyết định quản trị còn thiếu là đưa bất thường AMD vào ISA để xác minh tuân thủ SIS trước khi tiếp tục sử dụng dữ liệu điều hướng (A1, A4; NASA, [tr. 6](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6), [tr. 22–23](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22)).
+- Từ dấu hiệu bất thường tháng 4 đến khi xác định nguyên nhân ngày 29/09/1999 là **152–181 ngày** (NASA, [tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18), [tr. 14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14)).
+- Đề xuất ưu tiên Thẻ 3: Mission Assurance Manager chủ trì triển khai cơ chế ISA và chặn dữ liệu bất thường trong 30 ngày kể từ khi kế hoạch được phê duyệt.
 
 ## Dòng thời gian
-
-Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Khoảng cách giữa "bắt đầu" và "phát hiện" là thời gian phát hiện; ghi rõ nó.
 
 | Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn (tệp, dòng) |
 |---|---|---|---|
@@ -28,7 +19,8 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 | Bốn tháng đầu hành trình | Tệp AMD gặp lỗi định dạng, chưa được dùng để xác định quỹ đạo | Nhóm điều hướng vận hành; nguồn không nêu chức danh cá nhân | NASA, tr. 17–18 |
 | Tháng 4/1999 | Nhận thấy bất thường trong vòng một tuần sau khi dùng tệp đã sửa định dạng | Kỹ sư điều hướng vận hành tại JPL | NASA, tr. 18 |
 | Quá trình vận hành | Trao đổi bất thường qua email thay vì quy trình ISA chính thức | Nhóm điều hướng vận hành; nguồn không nêu chức danh cá nhân | NASA, tr. 22 |
-| 23/09/1999 | Mất tàu | Nguồn mô tả sự kiện, không nêu một chức danh phát hiện | NASA, tr. 13 |
+| 23/09/1999 | Mất tàu; tín hiệu cuối lúc 09:04:52 UTC, không thu lại sau khoảng che khuất dự kiến | Nguồn mô tả sự kiện, không nêu một chức danh phát hiện | NASA, [tr. 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13) |
+| Đến 25/09/1999 | Các lần thử thu lại tín hiệu tiếp tục nhưng không thành công. | Nguồn không chỉ định chức danh cá nhân | NASA, tr. 13, đoạn cuối ([tr. 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13)) |
 | 27/09/1999 | Trao đổi về sai lệch trong mô hình tính biến thiên vận tốc | Đội điều hướng vận hành và các kỹ sư tàu vũ trụ; nguồn không nêu chức danh cá nhân | NASA, tr. 14 |
 | 29/09/1999 | Xác định chính xác dữ liệu xung lực trong tệp AMD sử dụng sai đơn vị, khiến biến thiên vận tốc bị đánh giá thấp theo hệ số 4,45 | Nguồn không nêu chức danh cá nhân xác định lỗi | NASA, tr. 14 |
 | 10/11/1999 | Báo cáo điều tra Phase I | Ban điều tra MIB; Chủ tịch ban ký báo cáo | NASA, bìa và tr. 3 |
@@ -36,6 +28,17 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 Nguồn: [NASA, *Mars Climate Orbiter Mishap Investigation Board Phase I Report*](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf). Các trang dẫn ở đây trùng số thứ tự trang PDF tính từ 1; bìa là trang PDF 1, không in số trang. Nguồn có chỗ chỉ nêu nhóm, chưa đủ căn cứ gán một chức danh cá nhân.
 
 Khoảng một tuần là thời gian từ khi dùng tệp đã sửa định dạng đến khi thấy dấu hiệu bất thường, không phải thời gian từ lúc lỗi được đưa vào mã nguồn. Dấu hiệu tháng 4/1999 khác với việc xác định lỗi đơn vị ngày 29/09/1999; công bố báo cáo ngày 10/11/1999 cũng không phải thời điểm khôi phục nhiệm vụ. Chưa đủ căn cứ tính chính xác độ trễ từ lúc lỗi bắt đầu hoặc đến khi xử lý xong.
+
+**Độ trễ và cách chọn mốc**
+
+| Khoảng cần phân biệt | Kết quả | Căn cứ và giới hạn |
+|---|---|---|
+| Lúc lỗi khởi phát → lần đầu nhận thấy bất thường | Chưa tính được | Các đoạn đã đối chiếu không xác định ngày khởi phát lỗi; không lấy ngày phóng hoặc ngày bắt đầu dùng tệp làm ngày phát sinh lỗi. |
+| Bắt đầu dùng tệp đã sửa định dạng → nhận thấy bất thường | Trong vòng một tuần | NASA nêu trực tiếp ở tr. 18; đây là thời gian từ lúc sử dụng tệp, không phải từ lúc lỗi khởi phát ([tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18)). |
+| Nhận thấy bất thường trong tháng 4 → xác định nguyên nhân ngày 29/09/1999 | **152–181 ngày** | Khoảng tính theo ngày, không cộng thêm ngày đầu: 29/09 − 30/04 = 152; 29/09 − 01/04 = 181; dùng toàn bộ 01–30/04 vì nguồn không nêu ngày cụ thể (NASA, tr. 18 và 14). |
+| Mất tàu ngày 23/09 → xác định nguyên nhân ngày 29/09/1999 | **6 ngày** | Hiệu hai ngày trong NASA, tr. 13–14; không phải khoảng từ tín hiệu bất thường đầu tiên. |
+
+**Liên kết đọc kèm A1–A3:** A1 — Executive Summary và mục 4 ([tr. 6–7](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=6), [tr. 16](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16)); A2 — mục 4 và mục 5, Contributing Cause No. 1 ([tr. 16–17](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16)); A3 — Contributing Cause No. 1 ([tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18)), Communications Among Project Elements ([tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22)) và mốc xác định nguyên nhân ([tr. 14](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14)).
 
 ## Phần A · Phiếu mổ xẻ
 
@@ -53,15 +56,19 @@ Khoảng một tuần là thời gian từ khi dùng tệp đã sửa định d�
 
 ### Thẻ 1
 
+Ngưỡng, phân quyền, chi phí và hiệu lực là giả định thiết kế, cần kiểm định trước khi áp dụng thực tế.
+
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | … |
+| Tên kiểm soát | Đối chiếu kết quả điều hướng độc lập |
+| Đặt ở đâu | Quy trình tính toán và xác minh quỹ đạo trong vận hành |
+| Ngưỡng hoặc điều kiện | Đối chiếu cùng thời điểm, hệ quy chiếu và đơn vị; cảnh báo khi sai lệch vị trí **> 1 km** hoặc vận tốc **> 0,01 m/s**. |
+| Người ký (một chức danh) | Kỹ sư trưởng điều hướng — xác nhận kỹ thuật; quyền đóng ISA thuộc Mission Assurance Manager theo Thẻ 3. |
+| Tự động thế nào | Sau mỗi chu kỳ cập nhật quỹ đạo, đối chiếu Range + Doppler với NST qua luồng xử lý độc lập; kiểm tra tính độc lập của nguồn đo, phần mềm, cấu hình và mô hình lực. Khi vượt ngưỡng, cảnh báo, yêu cầu xác minh trước khi dùng kết quả cho quyết định quan trọng và chuyển bất thường sang Thẻ 3. Nếu thiếu nguồn đối chiếu hoặc căn cứ xác minh, ghi trạng thái `UNVERIFIED` và chuyển yêu cầu xác minh sang Thẻ 3. |
+| Bằng chứng để lại | Log đối chiếu, sai lệch, ngưỡng, phiên bản cấu hình, thời điểm cảnh báo, trạng thái và lý do xử lý, xác nhận kỹ thuật, mã bất thường liên kết ISA. |
+| Đáng làm không | **Giả định:** 24 tháng, 100 USD/giờ, xác suất sự cố 1%, thiệt hại 100 triệu USD, hiệu lực giảm rủi ro 50%.<br>Triển khai: (40 + 16) × 100 = 5.600 USD.<br>Vận hành: 24 × (1 + 0,5) × 100 + 24 × 10 = 3.840 USD (bảo trì, rà cảnh báo và hạ tầng).<br>**Tổng chi phí: 9.440 USD**, giả định đã có bộ giải độc lập và dữ liệu.<br>Thiệt hại kỳ vọng tránh được: 1% × 100 triệu × 50% = 500.000 USD; lợi ích ròng **490.560 USD**. Đáng đầu tư theo giả định, chưa kiểm chứng hiệu lực. |
+
+**Nguồn:** NASA [tr. 13](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13), [tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18) và [tr. 31](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=31). NST là phương án tham khảo từ khuyến nghị cho MPL, không phải phương pháp đã được xác nhận sử dụng trên MCO; các số liệu kinh tế không phải số liệu NASA.
 
 ### Thẻ 2
 
@@ -91,10 +98,16 @@ Thẻ 2 phát hiện lỗi kỹ thuật; Thẻ 3 bảo đảm mọi bất thư�
 
 ## Đề xuất của nhóm
 
-Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
+**Đề xuất trình nhóm:** Ưu tiên **Thẻ 3** vì giải quyết trực tiếp khoảng trống tại A4, nhất quán với A5 và có chi phí thấp nhất trong ba phương án theo kịch bản giả định 24 tháng. Thẻ 1 và Thẻ 2 hỗ trợ phát hiện bất thường.
 
-…
-
-| Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
+| Thẻ | Chức năng | Chi phí giả định trong 24 tháng | Hiệu quả và giới hạn |
 |---|---|---|---|
-| … | … | … | … |
+| 1 | Đối chiếu kết quả điều hướng độc lập trong vận hành | **9.440 USD** | Với hiệu lực giả định 50%, tránh được 500.000 USD; lợi ích ròng 490.560 USD; cần dữ liệu và phương pháp độc lập khả dụng. |
+| 2 | Kiểm tra đơn vị, giá trị và bộ chuẩn tại giao tiếp AMD | **13.200 USD**, theo Thẻ 2 mới nhất | Với hiệu lực giả định 50%, tránh được 500.000 USD; lợi ích ròng 486.800 USD; chuyển bất thường sang Thẻ 3 bằng mã dùng chung. |
+| 3 | Bắt buộc ISA, chặn dữ liệu bất thường và phê duyệt xử lý | **8.800 USD**, theo Thẻ 3 | Giao rõ quyền quyết định sử dụng lại dữ liệu; chưa định lượng riêng hiệu lực giảm rủi ro. |
+
+Thẻ 3 tiết kiệm **640 USD** so với Thẻ 1 và **4.400 USD** so với Thẻ 2. Cần kiểm chứng hiệu lực và chuẩn hóa phạm vi chi phí trước khi triển khai; không cộng trùng lợi ích giảm rủi ro. Đề xuất chưa được cả nhóm xác nhận.
+
+| Việc cần làm | Chủ trì (một chức danh) | Hạn đề xuất | Ưu tiên |
+|---|---|---|---|
+| Triển khai cơ chế bắt buộc mở ISA, chặn dữ liệu bất thường và phê duyệt trước khi tiếp tục sử dụng. | Mission Assurance Manager | Trong 30 ngày kể từ khi kế hoạch được phê duyệt | Cao |
