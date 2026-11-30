@@ -10,11 +10,17 @@ Dùng bảng doanh thu theo kênh và bảng dữ liệu chuyến đi trong [H�
 | Consumer | Ban điều hành và Trưởng bộ phận Marketing, vì sử dụng bảng doanh thu qua dashboard. | Khối Vận hành và nhóm Phân tích kinh doanh. Đối tác bảo hiểm chưa được tính là consumer chính thức vì mới đang xin dữ liệu, chưa được cấp quyền sử dụng. |
 | Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản) | Chủ sở hữu: Trưởng Khối Tài chính. Chủ quản: Trưởng bộ phận Data Engineering, vì Data Engineering vận hành và khai thác dữ liệu theo yêu cầu nghiệp vụ. | Chủ sở hữu: Trưởng Khối Vận hành. Chủ quản: Trưởng bộ phận Data Engineering, vì bộ phận này lưu trữ và vận hành dữ liệu chuyến đi. |
 | Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | Không áp dụng. Bảng không phải dữ liệu cá nhân, vì chỉ chứa doanh thu tổng hợp theo kênh và ngày, không xác định hoặc giúp xác định một cá nhân cụ thể. | CaseCo là bên kiểm soát và xử lý, vì vừa quyết định mục đích, phương tiện xử lý, vừa trực tiếp lưu trữ và xử lý dữ liệu cá nhân. Điểm đón và trả là dữ liệu vị trí, vì được ứng dụng lấy thông qua công nghệ định vị, giúp xác định vị trí của hành khách cụ thể theo Điều 31 Luật 91/2025. CaseCo chỉ được cung cấp dữ liệu cá nhân cho đối tác khi có sự đồng ý của chủ thể dữ liệu theo Điều 15 khoản 2 điểm b. Đối tác bảo hiểm là bên kiểm soát, vì tự quyết định mục đích sử dụng dữ liệu để thiết kế gói bảo hiểm chuyến đi. |
-| Dữ liệu này của ai? | | |
-| Ai được dùng, vào mục đích gì? | | |
-| Thế nào là đúng? | | |
-| Hỏng thì ai sửa, ai ký? | | |
-| Câu nào nhóm chưa trả lời được? | | |
+| Dữ liệu này của ai? | Trưởng Khối Tài chính có quyền quyết định; dữ liệu phản ánh doanh thu của CaseCo theo từng kênh và ngày. | CaseCo có quyền quyết định mục đích và phương tiện xử lý; hành khách là người được dữ liệu phản ánh và có quyền đối với dữ liệu cá nhân của mình. |
+| Ai được dùng, vào mục đích gì? | Ban điều hành dùng để đánh giá hiệu quả kinh doanh và ra quyết định; Marketing dùng để đánh giá hiệu quả từng kênh và điều chỉnh chiến dịch. | Khối Vận hành dùng để quản lý chuyến đi; nhóm Phân tích dùng để phân tích hoạt động kinh doanh. Không mặc nhiên được dùng để huấn luyện mô hình giá nếu chưa xác định mục đích và căn cứ xử lý phù hợp. |
+| Thế nào là đúng? | Tổng doanh thu trên dashboard theo tháng phải khớp với sổ cái kế toán, sai lệch tối đa 0%. | Một chuyến hợp lệ phải có mã chuyến duy nhất, số điện thoại đúng định dạng, điểm đón và trả hợp lệ, giá chuyến đi lớn hơn hoặc bằng 0. |
+| Hỏng thì ai sửa, ai ký? | Trưởng bộ phận Data Engineering chịu trách nhiệm sửa lỗi xử lý; Trưởng Khối Tài chính kiểm tra và ký xác nhận kết quả. | Trưởng bộ phận Data Engineering chịu trách nhiệm sửa lỗi dữ liệu; Trưởng Khối Vận hành kiểm tra và ký xác nhận tính hợp lệ nghiệp vụ. |
+| Câu nào nhóm chưa trả lời được? | Khi doanh thu một kênh đột ngột giảm 18%, ai có quyền kết luận số liệu sai và yêu cầu tạm ngừng sử dụng dashboard? | Hành khách đã đồng ý cho sử dụng dữ liệu vào những mục đích nào? Ai chịu trách nhiệm lưu trữ và cung cấp bằng chứng về sự đồng ý đó? |
+
+### Ghi chú của nhóm
+
+- **Thế nào là đúng (bảng doanh thu):** mức sai lệch 0% là quy tắc đề xuất, không phải dữ kiện đã có trong hồ sơ. Cần được Khối Tài chính phê duyệt.
+- **Ai được dùng (bảng chuyến đi):** không nên kết luận rằng cứ có dữ liệu chuyến đi là được huấn luyện mô hình giá. Phải xác định mục đích xử lý, căn cứ pháp lý và quyền sử dụng dữ liệu.
+- **Câu chưa trả lời được (bảng chuyến đi):** đây là khoảng trống governance quan trọng nhất: chưa biết ai quản lý bằng chứng đồng ý và phạm vi đồng ý của hành khách.
 
 ### Tự kiểm trước khi nộp
 
