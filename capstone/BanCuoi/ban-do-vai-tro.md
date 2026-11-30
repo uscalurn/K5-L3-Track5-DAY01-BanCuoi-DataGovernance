@@ -24,8 +24,8 @@ Dùng bảng doanh thu theo kênh và bảng dữ liệu chuyến đi trong [H�
 
 ### Tự kiểm trước khi nộp
 
-- [ ] Không ô owner nào ghi tên một phòng ban.
-- [ ] Data Engineering không là owner của bảng nào.
-- [ ] Bảng chuyến đi có ghi vai trò theo Luật 91/2025.
-- [ ] Hành khách (chủ thể dữ liệu) không bị ghi là một vai trò quản trị.
-- [ ] Dòng cuối có ít nhất một câu: câu chưa trả lời được là chỗ cần governance.
+- [x] Không ô owner nào ghi tên một phòng ban.
+- [x] Data Engineering không là owner của bảng nào.
+- [x] Bảng chuyến đi có ghi vai trò theo Luật 91/2025.
+- [x] Hành khách (chủ thể dữ liệu) không bị ghi là một vai trò quản trị.
+- [x] Dòng cuối có ít nhất một câu: câu chưa trả lời được là chỗ cần governance.

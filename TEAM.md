@@ -1,48 +1,74 @@
 # TEAM · Track 5 · Day 01
 
-- **Tên nhóm**
-- **Lớp**
-- **Ca được giao**
+- **Tên nhóm:** BanCuoi
+- **Lớp:** Track 5
+- **Ca được giao:** Ca 1 — Mars Climate Orbiter (NASA, 1999)
 
 ## Thành viên và phân công
 
-Điền một dòng cho mỗi thành viên. Dùng vai trò đã thống nhất trong [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) và ghi rõ phần việc mỗi người phụ trách.
-
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | Trưởng nhóm, người trình bày | Tạo repo, điền `TEAM.md` và `cam-ket-nhom.md`; viết Tóm tắt cho lãnh đạo, Đề xuất của nhóm và Thẻ 1; ghép `REPORT.md`, chạy `check_submission`; trình bày 2 phút |
-| 2 | | | Steward dữ liệu | Dựng Dòng thời gian; Phần A câu 1–4 (tóm tắt, lỗi gì, ai thấy khi nào, quyết định bị thiếu), mỗi câu có bằng chứng; viết Thẻ 2 |
+| 1 | Nguyễn Minh Nhân | 2A202603723 | Trưởng nhóm, người trình bày | Tạo repo, hoàn thiện `TEAM.md`, `cam-ket-nhom.md`, Tóm tắt lãnh đạo, Đề xuất nhóm và Thẻ 1; tích hợp báo cáo, chạy `check_submission`. |
+| 2 | Nguyễn Quang Tiệp | 2A202603946 | Steward dữ liệu | Dựng Dòng thời gian; Phần A câu 1–4 (tóm tắt, lỗi gì, ai thấy khi nào, quyết định bị thiếu), mỗi câu có bằng chứng; viết Thẻ 2 |
 | 3 | Trịnh Ngọc Ninh | 2A202603996 | Phụ trách quyền riêng tư, phụ trách rủi ro AI | Phần A câu 5–7 (vai trò, kiểu hỏng, chi phí 3 loại); `ban-do-vai-tro.md` cho 2 bảng, có vai trò theo Luật 91/2025 cho bảng chuyến đi; viết Thẻ 3 |
 
-**Việc chung:** cả nhóm chốt câu 4 (quyết định bị thiếu) trước khi viết thẻ; mỗi người soát thẻ của một người khác theo 4 tiêu chí (ngưỡng, người ký, tự động, bằng chứng); mỗi người tự điền mục INDIVIDUAL và tự làm phiếu ra lớp.
+**Việc chung:** Thống nhất quyết định tại A4, soát chéo các thẻ kiểm soát theo bốn tiêu chí và hoàn thành bài cá nhân.
 
 ## INDIVIDUAL
 
-Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình. Nêu một việc cụ thể bạn đã làm và một điều bạn học được từ ca của nhóm.
+### NguyenQuangTiep-2A202603946
 
-### HoVaTen-MSSV
+- **Phần tôi đã đóng góp:** Xây dựng dòng thời gian sự cố Mars Climate Orbiter, phân tích câu 1–4 của Phần A, xây dựng Thẻ kiểm soát số 2, đánh giá chi phí kiểm soát và rà soát Thẻ kiểm soát số 3.
+- **Điều tôi học được:** Việc có tiêu chuẩn dữ liệu chưa đủ để ngăn chặn sự cố. Cần xác định rõ trách nhiệm, quyền quyết định và cơ chế kiểm soát để bảo đảm tiêu chuẩn được thực thi, bất thường được phát hiện và xử lý kịp thời.
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+### NguyenMinhNhan-2A202603723
 
-### Người 1 — Incident & Evidence Analyst
+- **Phần tôi đã đóng góp:** Đối chiếu bằng chứng, bổ sung dòng thời gian và phân tích độ trễ của sự cố Mars Climate Orbiter. Xây dựng Thẻ kiểm soát 1, xác định ngưỡng cảnh báo, cơ chế xác minh độc lập và đánh giá chi phí. So sánh ba thẻ kiểm soát, đề xuất ưu tiên Thẻ 3, hoàn thiện tóm tắt lãnh đạo, bản cam kết nhóm và tích hợp báo cáo.
+- **Điều tôi học được:** Data Governance không chỉ giải quyết lỗi kỹ thuật mà còn xác định quyền quyết định, trách nhiệm và cơ chế thực thi chính sách. Kiểm soát hiệu quả cần có ngưỡng đo lường, người chịu trách nhiệm, khả năng tự động hóa và bằng chứng kiểm chứng.
+- **Công cụ hỗ trợ:** Sử dụng AI để tra cứu, biên tập và rà soát báo cáo.
 
-- **Phần tôi đã đóng góp:** Tôi đã lựa chọn hướng Thẻ 1 là phát hiện sớm sai lệch dữ liệu điều hướng bằng đối chiếu kết quả từ các nguồn hoặc phương pháp độc lập trong quá trình tính toán và xác minh quỹ đạo; tôi đã nêu phản ứng khi vượt ngưỡng và các bằng chứng cần lưu.
-- **Điều tôi học được:** **CHỜ NGƯỜI 1 TỰ VIẾT:** …
-- **Ghi nhận hỗ trợ:** Nội dung đóng góp trên dựa trên định hướng Người 1 đã cung cấp; phần biên tập báo cáo, tra cứu NASA, tính khoảng thời gian và chạy checker có agent hỗ trợ, không tự ghi thành hoạt động Người 1 đã tự thực hiện.
+#### Handout 02
 
-#### Theo dõi nhiệm vụ cá nhân của Người 1
+| Câu | Phân loại | Quyết định | Người có thẩm quyền |
+|---|---|---|---|
+| 1 | Management | Đổi tên cột theo quy chuẩn đã có, không thay đổi hợp đồng dữ liệu. | Trưởng bộ phận Data Engineering. |
+| 2 | Governance | Cho phép chia sẻ dữ liệu chuyến đi với đối tác bảo hiểm. | Trưởng Khối Vận hành, tham vấn bộ phận phụ trách quyền riêng tư. |
+| 3 | Governance | Quyết định chính sách lưu trữ log an toàn thông tin. | Đề xuất Trưởng bộ phận An toàn thông tin, tham vấn pháp chế và quyền riêng tư. |
+| 4 | Governance | Cho phép sử dụng dữ liệu chuyến đi để huấn luyện mô hình định giá. | Trưởng Khối Vận hành — Owner bảng chuyến đi. |
+| 5 | Governance | Phê duyệt công bố dashboard doanh thu theo kênh. | Trưởng Khối Tài chính. |
 
-| Nhiệm vụ | Yêu cầu và vị trí theo tài liệu | Tình trạng có bằng chứng |
+**Giả định:** Câu 1 thực hiện theo quy chuẩn đã có. Câu 3 là đề xuất phân quyền do hồ sơ CaseCo chưa xác định Owner của log.
+
+Nguồn: [Handout 02](docs/handouts/02-vong-1-ai-quyet-dinh.md), [Hồ sơ CaseCo](docs/handouts/01-ho-so-caseco.md), [Bản đồ vai trò](capstone/BanCuoi/ban-do-vai-tro.md).
+
+#### Handout 03
+
+**Quyết định:** Đổi công thức tính giá cước.
+
+| Bên | RACI | Lý do |
 |---|---|---|
-| Handout 02 | Tự trả lời 5 thẻ: quyết định bên trong, governance/management, ai quyết; sau đó so theo cặp; README nêu phần chính làm trên giấy, handout không quy định file nộp riêng. | Chưa có câu trả lời hoặc bằng chứng so theo cặp do Người 1 cung cấp. |
-| Handout 03 | Điền một chữ R/A/C/I và một dòng lý do cho mỗi bên trong 4 bên; handout không quy định file nộp riêng. | Chưa có câu trả lời do Người 1 cung cấp; câu “xong sớm” trong handout là phần thêm. |
-| INDIVIDUAL | Ghi đóng góp và điều học được tại chính mục INDIVIDUAL trong TEAM.md theo README. | Đã ghi đóng góp từ lựa chọn do Người 1 cung cấp; điều học được còn chờ Người 1 tự viết. |
-| Soát chéo thẻ | TEAM.md yêu cầu mỗi người soát thẻ của một người khác theo ngưỡng, người ký, tự động và bằng chứng. | Có ghi chú rà Thẻ 2 có agent hỗ trợ ở dưới; chưa xác nhận Người 1 đã tự rà hoặc trao đổi với người viết thẻ. |
-| Phiếu ra lớp — handout 07 | Nộp cá nhân: một quyết định cụ thể ở trường/nơi làm việc, một chức danh phía nghiệp vụ giữ quyết định và một câu lý do; README và handout 07 chưa chỉ định tên file hoặc đường dẫn nộp. | Chưa có câu trả lời do Người 1 cung cấp; cần theo nơi nộp giảng viên chỉ định, chưa tạo file tùy ý. |
+| Nhóm Định giá | R | Xây dựng và đề xuất công thức. |
+| Trưởng Khối Vận hành | A | Phê duyệt và chịu trách nhiệm nghiệp vụ. |
+| Data Engineering | C | Tham vấn tính khả thi và tác động đến hệ thống dữ liệu. |
+| Đội ứng dụng đặt xe | I | Tiếp nhận thông tin để triển khai công thức đã được phê duyệt. |
 
-Nguồn: [README — Luật chơi và Nộp bài](README.md#nộp-bài), [handout 02](docs/handouts/02-vong-1-ai-quyet-dinh.md), [handout 03](docs/handouts/03-vong-2-mau-raci.md), [handout 07](docs/handouts/07-phieu-ra-lop-va-thang-cham.md) và mục Việc chung của TEAM.md.
+**Câu mở rộng:** Trưởng Khối Tài chính là A đối với quyết định đổi cách tính doanh thu theo kênh.
 
-#### Ghi chú rà chéo Thẻ 2 có agent hỗ trợ
+Nguồn: [Handout 03](docs/handouts/03-vong-2-mau-raci.md).
 
-Theo [REPORT.md — Thẻ 2](capstone/BanCuoi/REPORT.md#thẻ-2), thẻ đã ghi ngưỡng kiểm tra, một chức danh ký, cách chạy kiểm thử/kiểm tra và các log, mã ISA, bản ghi phê duyệt; đây là nội dung kiểm soát đề xuất của nhóm. Mục “Đáng làm không” mới nêu phép so sánh, chưa có tham số, khoảng ước tính và giả định. Người 1 cần tự rà và xác nhận kết quả soát chéo; ghi chú này không xác nhận đã có trao đổi hoặc đồng thuận giữa các thành viên.
+#### Phiếu ra lớp — Handout 07
+
+Trong Build Phase, nhóm tôi xây dựng AI Agent tự động tạo dashboard từ yêu cầu ngôn ngữ tự nhiên. Quyết định chưa được phân định rõ trách nhiệm là có cho phép triển khai hệ thống khi độ chính xác của dữ liệu và KPI chưa đạt ngưỡng yêu cầu hay không.
+
+Tôi đề xuất Trưởng nhóm dự án giữ quyền quyết định vì chịu trách nhiệm về chất lượng sản phẩm, tiến độ triển khai và rủi ro từ kết quả do AI tạo ra.
+
+#### Soát chéo Thẻ 2
+
+| Tiêu chí | Nhận xét |
+|---|---|
+| Ngưỡng | Có đơn vị N·s, bộ chuẩn đạt 100%, sai số tương đối tối đa 0,1%. Trường hợp giá trị bằng 0 sử dụng điều kiện kiểm tra và dung sai tuyệt đối phù hợp. |
+| Người ký | Kỹ sư trưởng hệ thống chịu trách nhiệm phê duyệt kỹ thuật theo phương án đề xuất. |
+| Tự động hóa | Kiểm thử khi cập nhật phần mềm và tiếp nhận AMD; đối chiếu bằng bộ chuẩn độc lập, đánh dấu dữ liệu chưa xác minh và liên kết bất thường với ISA của Thẻ 3. |
+| Bằng chứng | Lưu phiên bản phần mềm, bộ chuẩn, mã AMD, đầu vào, đầu ra, sai số, dung sai, trạng thái kiểm thử và mã ISA. |
+
+**Đánh giá kinh tế:** Chi phí kiểm soát trong 24 tháng là 13.200 USD. Với hiệu lực giảm rủi ro giả định 50%, thiệt hại kỳ vọng tránh được là 500.000 USD và lợi ích ròng là 486.800 USD. Phép tính nhất quán; hiệu lực cần được kiểm chứng và không cộng trùng lợi ích với các thẻ khác.
