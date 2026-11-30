@@ -4,10 +4,10 @@ Dùng bảng doanh thu theo kênh và bảng dữ liệu chuyến đi trong [H�
 
 | | Bảng doanh thu theo kênh | Bảng dữ liệu chuyến đi |
 |---|---|---|
-| Owner (một chức danh) | | |
-| Steward | | |
-| Custodian | | |
-| Consumer | | |
+| Owner (một chức danh) | Trưởng Khối Tài chính, vì chịu trách nhiệm nghiệp vụ đối với định nghĩa và cách tính doanh thu theo kênh. | Trưởng Khối Vận hành, vì chịu trách nhiệm nghiệp vụ đối với hoạt động và dữ liệu chuyến đi. |
+| Steward | Trưởng nhóm Phân tích kinh doanh, vì xây dựng và duy trì định nghĩa, quy tắc tổng hợp doanh thu. | Trưởng Khối Vận hành, vì chịu trách nhiệm xác định tiêu chí thế nào là một chuyến đi hợp lệ. |
+| Custodian | Trưởng bộ phận Data Engineering, vì chịu trách nhiệm vận hành, lưu trữ và xử lý dữ liệu kỹ thuật. | Trưởng bộ phận Data Engineering, vì chịu trách nhiệm lưu trữ và quản lý dữ liệu trong kho. |
+| Consumer | Ban điều hành và Trưởng bộ phận Marketing, vì sử dụng bảng doanh thu qua dashboard. | Khối Vận hành và nhóm Phân tích kinh doanh. Đối tác bảo hiểm chưa được tính là consumer chính thức vì mới đang xin dữ liệu, chưa được cấp quyền sử dụng. |
 | Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản) | | |
 | Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | | |
 | Dữ liệu này của ai? | | |
