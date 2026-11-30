@@ -8,8 +8,8 @@ Dùng bảng doanh thu theo kênh và bảng dữ liệu chuyến đi trong [H�
 | Steward | Trưởng nhóm Phân tích kinh doanh, vì xây dựng và duy trì định nghĩa, quy tắc tổng hợp doanh thu. | Trưởng Khối Vận hành, vì chịu trách nhiệm xác định tiêu chí thế nào là một chuyến đi hợp lệ. |
 | Custodian | Trưởng bộ phận Data Engineering, vì chịu trách nhiệm vận hành, lưu trữ và xử lý dữ liệu kỹ thuật. | Trưởng bộ phận Data Engineering, vì chịu trách nhiệm lưu trữ và quản lý dữ liệu trong kho. |
 | Consumer | Ban điều hành và Trưởng bộ phận Marketing, vì sử dụng bảng doanh thu qua dashboard. | Khối Vận hành và nhóm Phân tích kinh doanh. Đối tác bảo hiểm chưa được tính là consumer chính thức vì mới đang xin dữ liệu, chưa được cấp quyền sử dụng. |
-| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản) | | |
-| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | | |
+| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản) | Chủ sở hữu: Trưởng Khối Tài chính. Chủ quản: Trưởng bộ phận Data Engineering, vì Data Engineering vận hành và khai thác dữ liệu theo yêu cầu nghiệp vụ. | Chủ sở hữu: Trưởng Khối Vận hành. Chủ quản: Trưởng bộ phận Data Engineering, vì bộ phận này lưu trữ và vận hành dữ liệu chuyến đi. |
+| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | Không áp dụng. Bảng không phải dữ liệu cá nhân, vì chỉ chứa doanh thu tổng hợp theo kênh và ngày, không xác định hoặc giúp xác định một cá nhân cụ thể. | CaseCo là bên kiểm soát và xử lý, vì vừa quyết định mục đích, phương tiện xử lý, vừa trực tiếp lưu trữ và xử lý dữ liệu cá nhân. Điểm đón và trả là dữ liệu vị trí (Điều 31), vì giúp xác định vị trí, hành trình của một cá nhân cụ thể khi gắn với thông tin hành khách. CaseCo chỉ được cung cấp dữ liệu cho đối tác bảo hiểm khi có sự đồng ý của chủ thể dữ liệu (Điều 15 k.2 điểm b). Đối tác là bên xử lý nếu quan hệ được xác lập bằng hợp đồng và đối tác chỉ xử lý theo yêu cầu của CaseCo; nếu đối tác tự quyết định mục đích và phương tiện xử lý thì phải đánh giá lại vai trò pháp lý của đối tác. |
 | Dữ liệu này của ai? | | |
 | Ai được dùng, vào mục đích gì? | | |
 | Thế nào là đúng? | | |
