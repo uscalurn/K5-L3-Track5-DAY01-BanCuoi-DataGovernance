@@ -50,9 +50,9 @@ Mốc 10/11/1999 là ngày báo cáo, không được dùng làm ngày phát hi�
 | 2 | Lỗi gì tồn tại? | Phần mềm mặt đất SM_FORCES xuất dữ liệu xung lực trong tệp AMD theo đơn vị lbf·s thay vì N·s như quy định trong Software Interface Specification (SIS). Phần mềm điều hướng sử dụng dữ liệu này với giả định rằng đơn vị đã đúng, khiến ảnh hưởng của lực đẩy lên quỹ đạo bị đánh giá thấp khoảng 4.45 lần | Báo cáo NASA, trang 16-17; mục 4 và mục 5, Contributing Cause No. 1 ([tr. 16](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=16), [tr. 17](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=17)) |
 | 3 | Ai đã thấy, khi nào? | Tháng 4/1999, các kỹ sư điều hướng vận hành tại JPL nhận thấy dữ liệu AMD đánh giá thấp ảnh hưởng của lực đẩy lên quỹ đạo, trong vòng khoảng 1 tuần kể từ khi bắt đầu sử dụng các tệp đã chỉnh sửa định dạng. Những mâu thuẫn dữ liệu được trao đổi qua email thay vì quy trình xử lý bất thường chính thức ISA | Báo cáo NASA, trang 18 và 22; mục 5: Contributing Cause No. 1, hai đoạn đầu tr. 18; Communications Among Project Elements, đoạn về email và ISA tr. 22 ([tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18), [tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22)) |
 | 4 | Quyết định nào đã không được ra? | Quyết định chính thức việc đưa bất thường dữ liệu AMD vào quy trình ISA để điều tra, xác minh sự tuân thủ đặc tả SIS và xác nhận dữ liệu đủ tin cậy trước khi tiếp tục sử dụng cho các quyết định quỹ đạo quan trọng | Báo cáo NASA, trang 22-23, mục `Communications Among Project Elements` |
-| 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | … | … |
-| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … |
-| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | … | … |
+| 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | Người tạo dữ liệu, người sử dụng dữ liệu và người chịu trách nhiệm bảo đảm dữ liệu đáng tin cậy không nhất thiết là cùng một người: nhóm phát triển phần mềm mặt đất của Lockheed Martin Astronautics (LMA) tạo dữ liệu AMD qua phần mềm SM_FORCES; nhóm điều hướng (Navigation Team) tại JPL dùng dữ liệu AMD để tính quỹ đạo; quản lý dự án và hệ thống kỹ thuật của JPL phải bảo đảm quy trình tích hợp, xác minh và chất lượng dữ liệu trước khi sử dụng.<br>**Vai trò: Steward. Chức danh: Mission Assurance Manager (Quản lý đảm bảo nhiệm vụ).** Lý do: người này phải theo dõi việc tuân thủ SIS, quản lý các ISA và bảo đảm bất thường được xử lý chính thức trước khi dữ liệu tiếp tục được sử dụng. | Báo cáo NASA, trang 6–7, 9–10 (các bên tạo, dùng, chịu trách nhiệm); trang 27–28 (Mission Assurance Manager có thể bảo đảm tệp AMD đáp ứng SIS và theo dõi việc giải quyết ISA); trang 22–23 (nhóm điều hướng dùng email thay vì quy trình ISA chính thức) |
+| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | **Kiểu 2: Chính sách không ai thực thi.** Quy trình ISA đã tồn tại, nhưng khi phát hiện xung đột dữ liệu, nhóm vẫn giải quyết qua email thay vì đưa vấn đề vào hệ thống theo dõi chính thức. Đây là thất bại trong thực thi quy trình, không đơn thuần là thiếu chính sách.<br>**Dấu hiệu đo được từ trước:** tháng 4/1999, chỉ trong vòng một tuần sau khi bắt đầu sử dụng các tệp AMD đã sửa định dạng, nhóm nhận thấy dữ liệu bất thường; AMD xảy ra thường xuyên gấp 10–14 lần dự kiến của nhóm điều hướng; sai lệch đơn vị gây chênh lệch hệ số 4,45 lần. | Báo cáo NASA, trang 17–18 và 22 |
+| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | **Trực tiếp:** báo cáo giai đoạn I không nêu giá trị bằng tiền của tàu MCO hoặc tổng chi phí sứ mệnh, vì vậy không tự gán một con số cho thiệt hại trực tiếp.<br>**Làm lại:** thành lập hai nhóm điều tra tại JPL trước khi có ban điều tra NASA; thành lập Mishap Investigation Board ngày 15/10/1999; họp điều tra tại JPL trong 5 ngày, từ 18–22/10/1999; rà soát phần mềm, quy trình xác minh, giao tiếp giữa các nhóm và xây dựng khuyến nghị phòng ngừa. Ước tính: 45 ngày công cho riêng ban điều tra, giả định 9 thành viên làm việc đủ 5 ngày (9 × 5). Đây chỉ là ước tính tối thiểu, chưa tính thời gian chuẩn bị, nhân sự kỹ thuật và hai nhóm điều tra JPL; không phải số liệu chi phí NASA công bố.<br>**Cơ hội bị lỡ:** mất nhiệm vụ vệ tinh thời tiết liên hành tinh đầu tiên của NASA tại sao Hỏa; mất vai trò chuyển tiếp thông tin liên lạc cho Mars Polar Lander; mất giai đoạn lập bản đồ khoa học dự kiến từ tháng 3/2000 đến tháng 1/2002, khoảng 22 tháng. Báo cáo giai đoạn I không có số liệu định giá bằng tiền cho những cơ hội này. | Báo cáo NASA, trang 6, 9–13 (trực tiếp, cơ hội bị lỡ); trang 15–16 (làm lại) |
 
 ## Phần B · Thẻ kiểm soát
 
@@ -68,11 +68,11 @@ Mốc 10/11/1999 là ngày báo cáo, không được dùng làm ngày phát hi�
 | Người ký (một chức danh) | **CHỜ NGƯỜI 1 XÁC NHẬN:** đúng một chức danh có thẩm quyền phê duyệt việc tiếp tục sử dụng kết quả sau xác minh: … |
 | Tự động thế nào | Phương pháp Người 1 đã chọn: đối chiếu kết quả từ các nguồn hoặc phương pháp điều hướng độc lập; **CHỜ NGƯỜI 1 XÁC NHẬN:** chọn nguồn/phương pháp cụ thể, cách bảo đảm tính độc lập, thời điểm chạy và cơ chế tự động đối chiếu, cảnh báo, yêu cầu xác minh: … |
 | Bằng chứng để lại | Kết quả đối chiếu, nhật ký cảnh báo, trạng thái xử lý và bản ghi phê duyệt, theo định hướng Người 1 |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | **CHỜ NGƯỜI 1 XÁC NHẬN:** tham số, nguồn, khoảng ước tính và giả định cho hai vế của phép so sánh: …; dữ liệu thiệt hại còn chờ phần A7 của Người 3, các giả định riêng cho kiểm soát do Người 1 chốt; chưa có căn cứ để kết luận kiểm soát đáng làm hoặc rẻ nhất |
+| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | **CHỜ NGƯỜI 1 XÁC NHẬN:** tham số, nguồn, khoảng ước tính và giả định cho hai vế của phép so sánh: …; A7 của Người 3 trên main đã có nội dung nhưng chưa định giá thiệt hại bằng tiền, các giả định riêng cho Thẻ 1 vẫn do Người 1 chốt; chưa có căn cứ để kết luận kiểm soát đáng làm hoặc rẻ nhất |
 
 **Đối chiếu rubric:** bằng chứng để lại đã được mô tả; ngưỡng chưa định lượng, người ký chưa có chức danh và tự động hóa chưa có cách chạy cụ thể, nên Thẻ 1 chưa đạt đủ bốn tiêu chí. Mục đáng làm không cũng còn thiếu tham số và giả định.
 
-**Đối chiếu mục đích:** định hướng Thẻ 1 kiểm tra kết quả điều hướng trong vận hành; Thẻ 2 hiện có kiểm tra đơn vị và giá trị tại giao tiếp AMD. Hai định hướng khác nhau theo nội dung đã ghi; Thẻ 3 còn trống nên chưa thể xác nhận Thẻ 1 khác Thẻ 3.
+**Đối chiếu mục đích:** định hướng Thẻ 1 đối chiếu kết quả điều hướng độc lập trong vận hành; Thẻ 2 trên main kiểm tra đơn vị và giá trị tại giao tiếp AMD; Thẻ 3 trên main quản lý việc mở ISA và phê duyệt xử lý bất thường. Mục đích phát hiện sai lệch bằng đối chiếu độc lập của Thẻ 1 được giữ riêng; phần cảnh báo và yêu cầu xác minh còn cần Người 1 xác nhận cách phối hợp với quy trình ở Thẻ 3 để tránh chồng chéo.
 
 **Bằng chứng để người học tự lựa chọn nguồn đối chiếu:** NASA, tr. 18, đoạn MPL Recommendation ([tr. 18](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18)) và tr. 22, đoạn về so sánh dữ liệu ([tr. 22](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22)). Khuyến nghị cho MPL là tài liệu tham khảo khi thiết kế đề xuất, không chứng minh MCO đã có thẻ kiểm soát này.
 
@@ -90,15 +90,17 @@ Mốc 10/11/1999 là ngày báo cáo, không được dùng làm ngày phát hi�
 
 ### Thẻ 3
 
+Thẻ 2 phát hiện lỗi kỹ thuật; Thẻ 3 bảo đảm mọi bất thường đã được phát hiện phải được đưa vào quy trình ISA và có người chịu trách nhiệm phê duyệt trước khi tiếp tục sử dụng dữ liệu.
+
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Kiểm soát bắt buộc mở ISA và phê duyệt bất thường dữ liệu trước khi sử dụng dữ liệu điều hướng. |
+| Đặt ở đâu | Chặn ở bước 3 – quyết định chính thức. Tại hệ thống quản lý nhiệm vụ và quy trình ISA của JPL, trước mỗi lần phần mềm điều hướng tiếp nhận và sử dụng tệp AMD. |
+| Ngưỡng hoặc điều kiện | Tự động kích hoạt khi một trong hai điều kiện xảy ra:<br>• Số lần xuất hiện AMD vượt quá 2 lần mức dự kiến trong một chu kỳ xử lý.<br>• Có bất kỳ sai lệch nào giữa dữ liệu AMD và đặc tả SIS.<br>Con số 10–14 lần trong báo cáo NASA có thể dùng làm bằng chứng để xây dựng ngưỡng, nhưng không nên lấy chính 10–14 làm ngưỡng cảnh báo vì khi đạt mức đó thì bất thường đã quá nghiêm trọng. Ngưỡng 2 lần là giả định thiết kế, cần được phê duyệt. |
+| Người ký (một chức danh) | Mission Assurance Manager (Quản lý đảm bảo nhiệm vụ). Khớp với câu 5: người chịu trách nhiệm giám sát tuân thủ và bảo đảm bất thường được xử lý chính thức. Chỉ người giữ chức danh này được quyền phê duyệt đóng ISA. |
+| Tự động thế nào | Khi phát hiện bất thường, hệ thống:<br>1. Tự động tạo phiếu ISA, gắn mã tệp AMD và thông tin bất thường.<br>2. Tự động chuyển trạng thái dữ liệu sang `BLOCKED`.<br>3. Gửi thông báo cho Mission Assurance Manager.<br>4. Chỉ chuyển sang `APPROVED` khi người này ký xác nhận ISA đã được xử lý.<br>5. Nếu chưa được phê duyệt, phần mềm điều hướng không được phép tiếp nhận tệp AMD.<br>Không phụ thuộc vào việc kỹ sư có nhớ gửi email hay không. |
+| Bằng chứng để lại | • Phiếu ISA có mã định danh duy nhất.<br>• Tệp AMD và kết quả kiểm tra đi kèm.<br>• Thời điểm phát hiện, người được thông báo.<br>• Trạng thái chặn và thời điểm chặn.<br>• Chữ ký điện tử của Mission Assurance Manager.<br>• Lịch sử thay đổi trạng thái và thời điểm cho phép sử dụng lại dữ liệu. |
+| Đáng làm không | **Chi phí kiểm soát (giả định):** xây dựng kiểm soát 40 giờ; bảo trì 2 giờ mỗi tháng; thời gian đánh giá 24 tháng; tổng công sức 88 giờ; đơn giá nhân công giả định 100 USD/giờ; **tổng chi phí 8.800 USD**.<br>**Thiệt hại kỳ vọng (giả định):** xác suất sự cố trong 24 tháng 1%; thiệt hại nếu xảy ra 100 triệu USD; **thiệt hại kỳ vọng 1 triệu USD**.<br>**So sánh:** thiệt hại kỳ vọng 1.000.000 USD so với 8.800 USD chi phí kiểm soát → **đáng đầu tư**. |
 
 ## Đề xuất của nhóm
 
